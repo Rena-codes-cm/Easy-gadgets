@@ -1,0 +1,6 @@
+{
+  "name": "Easy Gadgets",
+  "description": "Premium minimalist electronics and everyday gadgets storefront with smart audio, wearables, mobile accessories, and workspace essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
